@@ -1,6 +1,6 @@
 # Agent instructions
 
-- Maintain the static GitHub Pages site in `docs/`; no build dependencies unless justified.
+- Edit the report source at `docs/report.md`; regenerate `docs/index.html` with `ruby scripts/render-report.rb`.
 - Keep research in Korean, with technical terms in English when helpful.
 - Distinguish public reports, verified hands-on results, hypotheses, and unknowns. Never claim an experiment without evidence.
 - For new findings record date, source URL, observation, reproduction steps and limitations.
