@@ -20,6 +20,7 @@ http://localhost:8080 접속. 외부 라이브러리 및 API 키 불필요.
 
 ## Files
 - `docs/index.html`: 15개 리서치 섹션
+- `docs/technical-faq.html`: 23개 기술 질문, 공개 공유 화면 관찰, 실기 재현 절차
 - `docs/style.css`: 반응형 문서 UI
 - `docs/app.js`: 검색, 22개 PoC 검증 상태 및 메모, 로컬 저장, JSON 내보내기
 - `AGENTS.md`: Codex 작업 규칙
