@@ -28,9 +28,13 @@
 <a id="business"></a>
 <a id="q16"></a>
 
-### 제품과 회사 이력 · 공개 자료
+### 출시 공지 · 공식 자료
 
-- 미니앱 생성·공유는 국내에서 2026년 12월 2일 공개됐다고 보도됐다. 회화 암기장과 준비물 관리가 소개됐고, 공개 사용자 사례에서 대화로 수정하거나 하단 탭에 고정하는 흐름을 확인했다. [이데일리](https://m.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02004086645674912) · [ASAP 제작 사례](https://asapai.co.kr/p/pickle-miniapp/)
+- 피클 공식 사이트가 연결하는 Daniel Park 대표의 X 계정은 2026년 12월 2일 맞춤 미니앱 생성과 친구에게 공유하는 기능을 발표했다. 원문에 영상도 첨부돼 있다. 한국 App Store의 1.1.22 기록은 버전과 일반 수정 안내를 제공한다. [대표 출시 공지 원문](https://x.com/danifesto/status/2127984338591686676) · [피클 공식 사이트](https://www.pickle.com/help/) · [한국 App Store](https://apps.apple.com/kr/app/id6795790129)
+
+### 제품과 회사 이력 · 공개 보도와 사례
+
+- 국내 출시 보도와 사용자 사례에는 회화 암기장과 준비물 관리, 대화로 수정하고 하단 탭에 고정하는 흐름이 소개됐다. [이데일리](https://m.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02004086645674912) · [ASAP 제작 사례](https://asapai.co.kr/p/pickle-miniapp/)
 - Pickle, Inc.는 2024년 설립, 샌프란시스코 소재, YC Winter 2025 참가 기업이다. YC는 Daniel Park, Sanio Jung, Emmett Kim, Hojin Yu를 공동창업자로 소개한다. 초기 공개 제품은 화상회의용 AI 아바타였고, 이후 아시아 대상 개인 AI 에이전트로 제품을 확장했다. 국내 개인 AI 서비스는 2026년 10월 시작으로 보도됐다. [YC 기업 소개](https://www.ycombinator.com/companies/pickle-2) · [이데일리](https://m.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02004086645674912)
 - 12월 3일 보도는 국내 출시 약 50일 기준 이용자 약 70만 명과 모바일인덱스가 추산한 11월 월간 활성 이용자 약 57.7만 명을 전했다. 두 수치는 집계 기준이 서로 다른 피클 서비스 이용 지표다. 미니앱 이용 규모는 확인되지 않았다. [이데일리](https://m.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02004086645674912) · [뉴시스](https://www.newsis.com/view/NISX20261203_0003894015)
 
@@ -260,6 +264,12 @@
 ### 공식 문서의 적용 시점
 
 - 조사 기준일에는 한국어 이용약관 11월 24일 시행본과 개인정보 처리방침 11월 30일 시행본을 적용했다. 미니앱 지도·음악 미리듣기는 당시 12월 8일 시행 예정본에 기재된 내용으로 표시했다. [11월 24일 이용약관](https://pickle.com/ko/terms-of-service/2026-11-24) · [11월 30일 개인정보 처리방침](https://www.pickle.com/ko/privacy-policy/2026-11-30) · [12월 8일 시행 예정 개인정보 처리방침](https://www.pickle.com/ko/privacy-policy)
+
+### 공식 매뉴얼·개발 자료 검색 결과
+
+- **공식 도움말.** 2026년 12월 5일 한국어 도움말에서 ‘미니앱’을 검색했을 때 3D 월드의 AR 학습 글이 표시됐고, 같은 검색창의 ‘mini app’에는 결과가 없었다. 생성형 미니앱의 제작·공유 전용 매뉴얼은 확인하지 못했다. [피클 공식 도움말](https://www.pickle.com/help/)
+- **개발 자료.** 피클 공식 GitHub 공개 목록에는 Credential Enclave와 에이전트 벤치마크 포크가 있었다. 생성형 미니앱 SDK, API 사양, 저장소·공유 권한·버전·예약 작업의 기술 문서는 조사 범위에서 찾지 못했다. [피클 공식 GitHub](https://github.com/pickle-com)
+- **발표용 프레스킷.** 공식 프레스킷은 로고·앱 아이콘·캐릭터와 전화·예약·피클끼리 대화·서비스 연결의 제품 화면을 공개한다. 미니앱 전용 화면이나 기술 설명서는 프레스킷 페이지에서 확인되지 않았다. [피클 공식 프레스킷](https://pickle.com/press-kit)
 
 <a id="chapters"></a>
 
