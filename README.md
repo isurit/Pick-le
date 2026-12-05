@@ -4,6 +4,7 @@ Pickle AI 미니앱의 제품 구조, 실행 환경, 데이터, API, 권한과 �
 
 - [조사 보고서](https://isurit.github.io/Pick-le/)
 - [상세 기술 분석 · 23개 질문](https://isurit.github.io/Pick-le/technical-faq.html)
+- [위키독스 매뉴얼 교차 검토 · 20개 항목](https://isurit.github.io/Pick-le/manual-review.html)
 
 공개 공유 사례의 브라우저 관찰, 공식 문서와 보도, 미확인 항목을 구분합니다.
 
